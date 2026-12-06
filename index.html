@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Học CFOP: F2L, OLL, PLL</title>
+<meta name="description" content="Học CFOP: 41 case F2L, 57 case OLL, 21 case PLL. Mỗi case có cube riêng, công thức, setup và chạy chậm.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%8A%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="w">
+  <div class="bar"><span id="sync" aria-live="polite"></span><div id="auth"></div></div>
+  <h1>CFOP</h1>
+  <p class="sub">Ba bước F2L, OLL, PLL, mỗi case một cube riêng. Mỗi cube chỉ có hai nút: Setup đưa cube về đúng case, Xoay chạy công thức thật chậm. Đăng nhập để lưu những case đã thuộc.</p>
+  <p class="note">R, L, U, D, F, B là quay mặt phải, trái, trên, dưới, trước, sau theo chiều kim đồng hồ. Chữ thường r, l, f, d quay hai lớp cùng lúc, M quay lớp giữa theo chiều của L. Dấu ' là quay ngược chiều, số 2 là quay hai lần.</p>
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+  <div id="panels"></div>
+</div>
+
+<dialog id="dlg" aria-labelledby="dlgT">
+  <form id="frm">
+    <h2 id="dlgT">Đăng nhập</h2>
+    <p class="msg" id="msg" role="alert"></p>
+    <label>Tên đăng nhập
+      <input id="uName" autocomplete="username" autocapitalize="none" spellcheck="false" required minlength="3" maxlength="24">
+    </label>
+    <label>Mật khẩu
+      <input id="uPass" type="password" autocomplete="current-password" required minlength="8" maxlength="128">
+    </label>
+    <button class="go" id="submit" type="submit">Đăng nhập</button>
+    <button class="link" id="switch" type="button">Chưa có tài khoản? Đăng ký</button>
+    <button class="link" id="close" type="button">Đóng</button>
+  </form>
+</dialog>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
